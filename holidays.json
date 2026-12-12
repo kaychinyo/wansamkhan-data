@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 2026121205,
+  "revision": 2026121206,
   "calendars": {
     "TH": {
       "2026": [
@@ -949,7 +949,7 @@
         {"date":"2026-11-03","en":"Election Day","holiday":false,"kind":"publicHoliday","km":"ថ្ងៃបោះឆ្នោត","symbol":"checkmark.square.fill","th":"วันเลือกตั้งสหรัฐฯ"},
         {"date":"2026-11-11","en":"Veterans Day","holiday":true,"kind":"publicHoliday","km":"ទិវាអតីតយុទ្ធជន","symbol":"medal.fill","th":"วันทหารผ่านศึก"},
         {"date":"2026-11-26","en":"Thanksgiving Day","holiday":true,"kind":"publicHoliday","km":"ទិវាអរព្រះគុណ","symbol":"leaf.fill","th":"วันขอบคุณพระเจ้า"},
-        {"date":"2026-12-24","en":"Christmas Eve","holiday":false,"kind":"publicHoliday","km":"ថ្ងៃមុនបុណ្យណូអែល","symbol":"star.fill","th":"วันคริสต์มาสอีฟ"},
+        {"date":"2026-12-24","en":"Christmas Eve","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃមុនបុណ្យណូអែល","scope":"government","symbol":"star.fill","th":"วันคริสต์มาสอีฟ"},
         {"date":"2026-12-25","en":"Christmas Day","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃបុណ្យណូអែល","symbol":"gift.fill","th":"วันคริสต์มาส"},
         {"date":"2026-12-31","en":"New Year’s Eve","holiday":false,"kind":"publicHoliday","km":"ថ្ងៃចុងឆ្នាំ","symbol":"sparkles","th":"วันสิ้นปี"}
       ],
