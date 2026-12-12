@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 2026121203,
+  "revision": 2026121205,
   "calendars": {
     "TH": {
       "2026": [
@@ -439,7 +439,7 @@
         {"date":"2028-05-01","en":"National Labour Day","holiday":true,"kind":"publicHoliday","km":"ទិវាពលកម្មជាតិ","scope":"privateSector","symbol":"hammer.fill","th":"วันแรงงานแห่งชาติ"},
         {"badge":"sparkles","date":"2028-05-04","en":"Coronation Day","holiday":true,"kind":"royal","km":"ព្រះរាជពិធីគ្រងព្រះបរមរាជសម្បត្តិ","symbol":"crown.fill","th":"วันฉัตรมงคล"},
         {"badge":"sparkles","date":"2028-05-08","en":"Visakha Bucha Day (est.)","holiday":true,"kind":"buddhistMajor","km":"ពិធីបុណ្យវិសាខបូជា (ប្រហាក់ប្រហែល)","symbol":"monk","th":"วันวิสาขบูชา (โดยประมาณ)"},
-        {"date":"2028-05-08","en":"National Tree Day","holiday":false,"kind":"publicHoliday","km":"រុក្ខទិវាជាតិថៃ","symbol":"tree.circle.fill","th":"วันต้นไม้ประจำปีของชาติ"},
+        {"date":"2028-05-08","en":"National Tree Day (est.)","holiday":false,"kind":"publicHoliday","km":"រុក្ខទិវាជាតិថៃ (ប្រហាក់ប្រហែល)","symbol":"tree.circle.fill","th":"วันต้นไม้ประจำปีของชาติ (โดยประมาณ)"},
         {"date":"2028-05-10","en":"National Mangrove Forest Day","holiday":false,"kind":"publicHoliday","km":"ទិវាព្រៃកោងកាងជាតិ","symbol":"water.waves","th":"วันป่าชายเลนแห่งชาติ"},
         {"date":"2028-05-10","en":"National Work Safety Day","holiday":false,"kind":"publicHoliday","km":"ទិវាសុវត្ថិភាពការងារជាតិ","symbol":"exclamationmark.shield.fill","th":"วันความปลอดภัยในการทำงานแห่งชาติ"},
         {"date":"2028-05-14","en":"Thai Buffalo Conservation Day","holiday":false,"kind":"publicHoliday","km":"ទិវាអភិរក្សក្របីថៃ","symbol":"pawprint.circle.fill","th":"วันอนุรักษ์ควายไทย"},
@@ -459,7 +459,7 @@
         {"date":"2028-07-04","en":"Princess Chulabhorn's Birthday","holiday":false,"kind":"royal","km":"ទិវាខួបប្រសូតព្រះនាងចុឡាភរណ៍","symbol":"birthday.cake.fill","th":"วันคล้ายวันประสูติ เจ้าฟ้าจุฬาภรณวลัยลักษณ์ฯ"},
         {"badge":"sun.max.fill","date":"2028-07-06","en":"Asanha Bucha Day (est.)","holiday":true,"kind":"buddhistMajor","km":"ពិធីបុណ្យអាសាឡ្ហបូជា (ប្រហាក់ប្រហែល)","symbol":"monk","th":"วันอาสาฬหบูชา (โดยประมาณ)"},
         {"badge":"leaf.fill","date":"2028-07-07","en":"Buddhist Lent Day (est.)","holiday":true,"kind":"buddhistMajor","km":"ថ្ងៃចូលវស្សា (ប្រហាក់ប្រហែល)","scope":"government","symbol":"monk","th":"วันเข้าพรรษา (โดยประมาณ)"},
-        {"date":"2028-07-07","en":"National No Alcohol Day","holiday":false,"kind":"publicHoliday","km":"ទិវាជាតិគ្មានសុរា","symbol":"wineglass","th":"วันงดดื่มสุราแห่งชาติ"},
+        {"date":"2028-07-07","en":"National No Alcohol Day (est.)","holiday":false,"kind":"publicHoliday","km":"ទិវាជាតិគ្មានសុរា (ប្រហាក់ប្រហែល)","symbol":"wineglass","th":"วันงดดื่มสุราแห่งชาติ (โดยประมาณ)"},
         {"date":"2028-07-11","en":"King Narai Memorial Day","holiday":false,"kind":"royal","km":"ទិវារំលឹកព្រះបាទនារាយណ៍មហារាជ","symbol":"crown.fill","th":"วันสมเด็จพระนารายณ์มหาราช"},
         {"date":"2028-07-13","en":"Princess Soamsawali's Birthday","holiday":false,"kind":"royal","km":"ទិវាខួបប្រសូតព្រះនាងសោមសវលី","symbol":"birthday.cake.fill","th":"วันคล้ายวันประสูติ พระองค์เจ้าโสมสวลีฯ"},
         {"badge":"sun.max.fill","date":"2028-07-28","en":"H.M. King's Birthday","holiday":true,"kind":"royal","km":"ទិវាចម្រើនព្រះជន្មព្រះមហាក្សត្រថៃ","symbol":"crown.fill","th":"วันเฉลิมพระชนมพรรษา ร.10"},
@@ -563,9 +563,9 @@
         {"date":"2026-03-15","en":"World Consumer Rights Day","holiday":false,"kind":"publicHoliday","km":"ទិវាសិទ្ធិអ្នកប្រើប្រាស់ពិភពលោក","symbol":"cart.fill","th":"วันสิทธิผู้บริโภคสากล"},
         {"date":"2026-03-20","en":"Dragon Head Raising Festival","holiday":false,"kind":"publicHoliday","km":"ពិធីបុណ្យនាគងើបក្បាល","symbol":"lizard.fill","th":"เทศกาลมังกรเงยหน้า (หลงไถโถว)"},
         {"date":"2026-03-20","en":"Spring Equinox (Chunfen)","holiday":false,"kind":"publicHoliday","km":"ឈុនហ្វឹន (សមរាត្រីនិទាឃរដូវ)","symbol":"circle.lefthalf.filled","th":"ชุนเฟิน (วสันตวิษุวัต)"},
-        {"date":"2026-04-04","en":"Qingming Festival","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง"},
+        {"date":"2026-04-04","en":"Qingming Holiday","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"วันหยุดเทศกาลเช็งเม้ง"},
         {"date":"2026-04-05","en":"Qingming Festival","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง"},
-        {"date":"2026-04-06","en":"Qingming Festival","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง"},
+        {"date":"2026-04-06","en":"Qingming Holiday","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"วันหยุดเทศกาลเช็งเม้ง"},
         {"date":"2026-04-15","en":"National Security Education Day","holiday":false,"kind":"publicHoliday","km":"ទិវាអប់រំសន្តិសុខជាតិ","symbol":"lock.shield.fill","th":"วันการศึกษาความมั่นคงแห่งชาติ"},
         {"date":"2026-04-19","en":"Shangsi Festival","holiday":false,"kind":"publicHoliday","km":"ពិធីបុណ្យសាងស៊ឺ (ថ្ងៃទី៣ ខែទី៣ ចិន)","symbol":"water.waves","th":"เทศกาลซ่างซื่อ (ขึ้น 3 ค่ำ เดือน 3 จีน)"},
         {"date":"2026-04-20","en":"Grain Rain (Guyu)","holiday":false,"kind":"publicHoliday","km":"គូយូ (ភ្លៀងធញ្ញជាតិ)","symbol":"cloud.rain.fill","th":"กู่อวี่ (ฝนธัญพืช)"},
@@ -696,8 +696,8 @@
         {"date":"2027-03-12","en":"Arbor Day","holiday":false,"kind":"publicHoliday","km":"ទិវាដាំដើមឈើ","symbol":"tree.fill","th":"วันปลูกต้นไม้"},
         {"date":"2027-03-15","en":"World Consumer Rights Day","holiday":false,"kind":"publicHoliday","km":"ទិវាសិទ្ធិអ្នកប្រើប្រាស់ពិភពលោក","symbol":"cart.fill","th":"วันสิทธิผู้บริโภคสากล"},
         {"date":"2027-03-21","en":"Spring Equinox (Chunfen)","holiday":false,"kind":"publicHoliday","km":"ឈុនហ្វឹន (សមរាត្រីនិទាឃរដូវ)","symbol":"circle.lefthalf.filled","th":"ชุนเฟิน (วสันตวิษุวัต)"},
-        {"date":"2027-04-03","en":"Qingming Festival","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง"},
-        {"date":"2027-04-04","en":"Qingming Festival","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง"},
+        {"date":"2027-04-03","en":"Qingming Holiday","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"วันหยุดเทศกาลเช็งเม้ง"},
+        {"date":"2027-04-04","en":"Qingming Holiday","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"วันหยุดเทศกาลเช็งเม้ง"},
         {"date":"2027-04-05","en":"Qingming Festival","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง"},
         {"date":"2027-04-09","en":"Shangsi Festival","holiday":false,"kind":"publicHoliday","km":"ពិធីបុណ្យសាងស៊ឺ (ថ្ងៃទី៣ ខែទី៣ ចិន)","symbol":"water.waves","th":"เทศกาลซ่างซื่อ (ขึ้น 3 ค่ำ เดือน 3 จีน)"},
         {"date":"2027-04-15","en":"National Security Education Day","holiday":false,"kind":"publicHoliday","km":"ទិវាអប់រំសន្តិសុខជាតិ","symbol":"lock.shield.fill","th":"วันการศึกษาความมั่นคงแห่งชาติ"},
@@ -825,8 +825,8 @@
         {"date":"2028-03-15","en":"World Consumer Rights Day","holiday":false,"kind":"publicHoliday","km":"ទិវាសិទ្ធិអ្នកប្រើប្រាស់ពិភពលោក","symbol":"cart.fill","th":"วันสิทธิผู้บริโภคสากล"},
         {"date":"2028-03-20","en":"Spring Equinox (Chunfen)","holiday":false,"kind":"publicHoliday","km":"ឈុនហ្វឹន (សមរាត្រីនិទាឃរដូវ)","symbol":"circle.lefthalf.filled","th":"ชุนเฟิน (วสันตวิษุวัต)"},
         {"date":"2028-03-28","en":"Shangsi Festival","holiday":false,"kind":"publicHoliday","km":"ពិធីបុណ្យសាងស៊ឺ (ថ្ងៃទី៣ ខែទី៣ ចិន)","symbol":"water.waves","th":"เทศกาลซ่างซื่อ (ขึ้น 3 ค่ำ เดือน 3 จีน)"},
-        {"date":"2028-04-02","en":"Qingming Festival (est.)","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង (ប្រហាក់ប្រហែល)","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง (โดยประมาณ)"},
-        {"date":"2028-04-03","en":"Qingming Festival (est.)","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង (ប្រហាក់ប្រហែល)","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง (โดยประมาณ)"},
+        {"date":"2028-04-02","en":"Qingming Holiday (est.)","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកបុណ្យឆេងម៉េង (ប្រហាក់ប្រហែល)","symbol":"leaf.fill","th":"วันหยุดเทศกาลเช็งเม้ง (โดยประมาณ)"},
+        {"date":"2028-04-03","en":"Qingming Holiday (est.)","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកបុណ្យឆេងម៉េង (ប្រហាក់ប្រហែល)","symbol":"leaf.fill","th":"วันหยุดเทศกาลเช็งเม้ง (โดยประมาณ)"},
         {"date":"2028-04-04","en":"Qingming Festival (est.)","holiday":true,"kind":"publicHoliday","km":"ពិធីបុណ្យឆេងម៉េង (ប្រហាក់ប្រហែល)","symbol":"leaf.fill","th":"เทศกาลเช็งเม้ง (โดยประมาณ)"},
         {"date":"2028-04-04","en":"Qingming Festival","holiday":false,"kind":"chinese","km":"ពិធីបុណ្យឆេងម៉េង","symbol":"leaf.fill","th":"วันเช็งเม้ง"},
         {"date":"2028-04-15","en":"National Security Education Day","holiday":false,"kind":"publicHoliday","km":"ទិវាអប់រំសន្តិសុខជាតិ","symbol":"lock.shield.fill","th":"วันการศึกษาความมั่นคงแห่งชาติ"},
@@ -1232,6 +1232,7 @@
         {"date":"2026-10-03","en":"National Foundation Day","holiday":true,"kind":"publicHoliday","km":"ទិវាស្ថាបនាជាតិ","symbol":"flag.fill","th":"วันสถาปนาชาติ"},
         {"date":"2026-10-05","en":"National Foundation Day Substitute Holiday","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកសងជំនួសទិវាស្ថាបនាជាតិ","symbol":"calendar.badge.plus","th":"วันหยุดชดเชยวันสถาปนาชาติ"},
         {"date":"2026-10-09","en":"Hangul Day","holiday":true,"kind":"publicHoliday","km":"ទិវាអក្សរហាន់គុល","symbol":"character.book.closed.fill","th":"วันฮันกึล"},
+        {"date":"2026-12-03","en":"December 3 People's Sovereignty Day","holiday":false,"kind":"publicHoliday","km":"ទិវាអធិបតេយ្យភាពប្រជាជន ៣ ធ្នូ","symbol":"person.3.fill","th":"วันอำนาจอธิปไตยของประชาชน 3 ธันวาคม"},
         {"date":"2026-12-22","en":"Dongji (Winter Solstice)","holiday":false,"kind":"publicHoliday","km":"ថ្ងៃដុងជី (សូរ្យាយនរដូវរងា)","symbol":"snowflake","th":"วันทงจี (เหมายัน)"},
         {"date":"2026-12-25","en":"Christmas Day","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃបុណ្យណូអែល","symbol":"gift.fill","th":"วันคริสต์มาส"}
       ],
@@ -1273,6 +1274,7 @@
         {"date":"2027-10-04","en":"National Foundation Day Substitute Holiday","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកសងជំនួសទិវាស្ថាបនាជាតិ","symbol":"calendar.badge.plus","th":"วันหยุดชดเชยวันสถาปนาชาติ"},
         {"date":"2027-10-09","en":"Hangul Day","holiday":true,"kind":"publicHoliday","km":"ទិវាអក្សរហាន់គុល","symbol":"character.book.closed.fill","th":"วันฮันกึล"},
         {"date":"2027-10-11","en":"Hangul Day Substitute Holiday","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកសងជំនួសទិវាអក្សរហាន់គុល","symbol":"calendar.badge.plus","th":"วันหยุดชดเชยวันฮันกึล"},
+        {"date":"2027-12-03","en":"December 3 People's Sovereignty Day","holiday":false,"kind":"publicHoliday","km":"ទិវាអធិបតេយ្យភាពប្រជាជន ៣ ធ្នូ","symbol":"person.3.fill","th":"วันอำนาจอธิปไตยของประชาชน 3 ธันวาคม"},
         {"date":"2027-12-22","en":"Dongji (Winter Solstice)","holiday":false,"kind":"publicHoliday","km":"ថ្ងៃដុងជី (សូរ្យាយនរដូវរងា)","symbol":"snowflake","th":"วันทงจี (เหมายัน)"},
         {"date":"2027-12-25","en":"Christmas Day","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃបុណ្យណូអែល","symbol":"gift.fill","th":"วันคริสต์มาส"},
         {"date":"2027-12-27","en":"Christmas Substitute Holiday","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកសងជំនួសបុណ្យណូអែល","symbol":"calendar.badge.plus","th":"วันหยุดชดเชยคริสต์มาส"}
@@ -1311,6 +1313,7 @@
         {"date":"2028-10-04","en":"Chuseok Holiday (est.)","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃក្រោយបុណ្យជូសុក (ប្រហាក់ប្រហែល)","symbol":"moon.fill","th":"วันหลังชูซอก (โดยประมาณ)"},
         {"date":"2028-10-05","en":"Substitute Holiday (est.)","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃឈប់សម្រាកសងជំនួស (ប្រហាក់ប្រហែល)","symbol":"calendar.badge.plus","th":"วันหยุดชดเชย (ชูซอกตรงกับวันสถาปนาชาติ) (โดยประมาณ)"},
         {"date":"2028-10-09","en":"Hangul Day","holiday":true,"kind":"publicHoliday","km":"ទិវាអក្សរហាន់គុល","symbol":"character.book.closed.fill","th":"วันฮันกึล"},
+        {"date":"2028-12-03","en":"December 3 People's Sovereignty Day","holiday":false,"kind":"publicHoliday","km":"ទិវាអធិបតេយ្យភាពប្រជាជន ៣ ធ្នូ","symbol":"person.3.fill","th":"วันอำนาจอธิปไตยของประชาชน 3 ธันวาคม"},
         {"date":"2028-12-21","en":"Dongji (Winter Solstice)","holiday":false,"kind":"publicHoliday","km":"ថ្ងៃដុងជី (សូរ្យាយនរដូវរងា)","symbol":"snowflake","th":"วันทงจี (เหมายัน)"},
         {"date":"2028-12-25","en":"Christmas Day","holiday":true,"kind":"publicHoliday","km":"ថ្ងៃបុណ្យណូអែល","symbol":"gift.fill","th":"วันคริสต์มาส"}
       ]
